@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Anak, did you eat? No? There's rice. There's always rice — even when there's no rice, there's rice.";
+  "You will eat. You will eat the whole plate — even the sauce, even the corner where the eggplant got stuck to the Tupperware, you scrape it. Tania scraped it, Tania got tall, you're still five-two.";
 
 function validate(line: string): void {
   if (line.includes("\n") || line.includes("\r")) {
